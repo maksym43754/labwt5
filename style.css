@@ -1,0 +1,35 @@
+:root { font-family: system-ui, Segoe UI, Roboto, Arial; }
+* { box-sizing: border-box; margin:0; padding:0; }
+
+body { background:#fff; color:#000; }
+
+header {
+  display:flex; gap:12px; align-items:center; padding:12px 18px; border-bottom:1px solid #ddd;
+}
+header h2 { margin:0; }
+header nav a { margin-right:12px; text-decoration:none; color:inherit; }
+.search_area { margin-left:auto; display:flex; gap:8px; align-items:center; }
+
+.container { max-width:1100px; margin:18px auto; padding:12px; }
+.row { display:flex; gap:18px; }
+.col { flex:1; }
+
+/* main layout */
+.main { display:flex; gap:18px; }
+.card, .panel { border:1px solid #ccc; padding:12px; }
+form .f_b { margin-bottom:10px; }
+input[type=text], input[type=url], input[type=number] { width:100%; padding:8px; }
+button { padding:8px 10px; border:1px solid #000; background:transparent; cursor:pointer; }
+
+.ul_item { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:12px; }
+.card_one { width:200px; border:1px solid #aaa; padding:8px; display:flex; flex-direction:column; gap:8px; }
+.card_one img { width:100%; height:120px; object-fit:cover; background:#f4f4f4; }
+.card_body { display:flex; flex-direction:column; gap:4px; }
+
+.delete_area { border:2px dashed #666; padding:8px; text-align:center; margin-top:12px; }
+.hidden { display:none; }
+.sort_controls { display:flex; gap:8px; align-items:center; }
+.panel_header { display:flex; justify-content:space-between; align-items:center; }
+.buttons { display:flex; gap:8px; }
+
+@media (max-width:720px){ .row{flex-direction:column} }
